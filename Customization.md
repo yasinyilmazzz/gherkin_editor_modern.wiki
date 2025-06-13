@@ -1,0 +1,2 @@
+* **Styling:** The editor's appearance can be customized by modifying the `style.css` file.
+* **Keywords:** The Gherkin keywords can be modified by changing the `GHERKIN_KEYWORDS` array in `script.js`.
